@@ -20,5 +20,8 @@ jobs:
       - name: install dependency
         run: npm ci
 
+      - name: run test cases
+        run: npm run test
+
       - name: make react build
         run: npm run build
